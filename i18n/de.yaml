@@ -78,8 +78,6 @@
   translation: "Für die Blogsuche wird JavaScript benötigt."
 - id: blog_search_label
   translation: "Suche nach"
-- id: share
-  translation: "Teilen"
 - id: recommended_post
   translation: "Von uns für dich empfohlen"
 - id: education
