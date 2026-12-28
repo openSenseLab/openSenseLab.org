@@ -104,3 +104,5 @@
   translation: new projects
 - id: more_information_under
   translation: More information here
+- id: event_time
+  translation: "{{ .Time }}"

@@ -100,3 +100,5 @@
   translation: Schließen
 - id: more_information_under
   translation: Mehr Informationen unter
+- id: event_time
+  translation: "{{ .Time }} Uhr"

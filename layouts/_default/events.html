@@ -45,8 +45,9 @@
                 >
                   <h4 class="card-subtitle text-muted pr-2">
                     {{ if eq $start $end }} {{ $start | time.Format ":date_long"
-                    }} {{ else }} {{ printf "%s – %s" ($start | time.Format
-                    ":date_long") ($end | time.Format ":date_long") }} {{ end }}
+                    -}} {{ else }} {{ printf "%s – %s" ($start | time.Format
+                    ":date_long") ($end | time.Format ":date_long") -}} {{ end }}
+                    {{- with partial "events/time.html" $event }}, {{ . }}{{ end }}
                   </h4>
 
                   <div>
@@ -74,10 +75,13 @@
                 </h4>
                 {{ end }}
 
-                <p class="card-text py-2">
-                  {{ $event.Content }} {{ i18n "more_information_under" }}:
-                  <a href="{{ $event.Permalink }}">{{ $event.Params.link }}</a>
-                </p>
+                <div class="card-text l__content py-2">
+                  {{ $event.Content }}
+                  <p>
+                    {{ i18n "more_information_under" }}:
+                    <a href="{{ $event.Permalink }}">{{ $event.Params.link }}</a>
+                  </p>
+                </div>
               </div>
             </div>
           </li>
