@@ -1,0 +1,17 @@
+{{- /*
+  Returns the formatted time of an event page, or an empty string if no
+  time is set. Usage:
+
+    {{ with partial "events/time.html" $page }}, {{ . }}{{ end }}
+
+  Front matter (both optional):
+    eventtime: "17:00"
+    eventtimeend: "20:00"   -> only used together with eventtime
+*/ -}}
+{{ $time := "" }}
+{{ with .Params.eventtime }}
+  {{ $time = string . }}
+  {{ with $.Params.eventtimeend }}{{ $time = printf "%s – %s" $time (string .) }}{{ end }}
+  {{ $time = i18n "event_time" (dict "Time" $time) }}
+{{ end }}
+{{ return $time }}

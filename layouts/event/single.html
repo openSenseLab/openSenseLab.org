@@ -60,7 +60,9 @@
             <span class="bold">Datum</span><br />{{ . | time.Format "02.01.2006"
             }} – {{ $.Params.eventdateend | time.Format "02.01.2006" }}
           </p>
-          {{ end }} {{ end }} {{ with .Params.location }}
+          {{ end }} {{ end }} {{ with partial "events/time.html" . }}
+          <p><span class="bold">Uhrzeit</span><br />{{ . }}</p>
+          {{ end }} {{ with .Params.location }}
           <p><span class="bold">Ort</span><br />{{ . }}</p>
           {{ end }} {{ with .Params.link }}
           <p>

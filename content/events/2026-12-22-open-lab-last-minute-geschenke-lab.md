@@ -3,6 +3,8 @@ title: "Open Lab: Last-Minute Geschenke Lab"
 type: "event"
 date: 2026-11-06
 eventdate: 2026-12-22
+eventtime: "16:00"
+eventtimeend: "18:00"
 location: ""
 link: https://jugendhackt.org/kalender/open-lab-last-minute-geschenke-lab/
 tags: ["Jugend hackt"]
